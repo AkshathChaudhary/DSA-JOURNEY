@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0231-power-of-two) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0131-palindrome-partitioning) |
 | [0338-counting-bits](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0338-counting-bits) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
