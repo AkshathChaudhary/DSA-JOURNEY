@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0225-implement-stack-using-queues) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0100-same-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0210-course-schedule-ii) |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -468,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0144-binary-tree-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0173-binary-search-tree-iterator) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
