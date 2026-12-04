@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0144-binary-tree-preorder-traversal) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0207-course-schedule) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -474,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0099-recover-binary-search-tree) |
 | [0100-same-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0101-symmetric-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0114-flatten-binary-tree-to-linked-list) |
