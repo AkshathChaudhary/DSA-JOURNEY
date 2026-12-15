@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0509-fibonacci-number) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Counting
 |  |
 | ------- |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0210-course-schedule-ii) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0994-rotting-oranges) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2596-check-knight-tour-configuration) |
 ## Linked List
@@ -450,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0239-sliding-window-maximum) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -566,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0210-course-schedule-ii) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
 | ------- |
@@ -575,4 +580,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0207-course-schedule) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
