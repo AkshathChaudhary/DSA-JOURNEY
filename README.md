@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2965-find-missing-and-repeated-values) |
 ## Floyd's Cycle Finding Algorithm
@@ -594,4 +595,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1192-critical-connections-in-a-network) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
