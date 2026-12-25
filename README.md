@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0672-bulb-switcher-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2965-find-missing-and-repeated-values) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0672-bulb-switcher-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1192-critical-connections-in-a-network](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1192-critical-connections-in-a-network) |
@@ -388,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0210-course-schedule-ii) |
 | [0662-maximum-width-of-binary-tree](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0733-flood-fill) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0994-rotting-oranges) |
