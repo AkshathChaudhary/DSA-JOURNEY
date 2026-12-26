@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0876-middle-of-the-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
 | ------- |
