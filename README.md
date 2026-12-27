@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2596-check-knight-tour-configuration) |
 | [3842-toggle-light-bulbs](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0672-bulb-switcher-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2965-find-missing-and-repeated-values) |
+| [3894-traffic-signal-color](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
