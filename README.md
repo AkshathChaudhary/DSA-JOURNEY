@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
