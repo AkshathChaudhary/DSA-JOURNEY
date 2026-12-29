@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3894-traffic-signal-color) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1552-magnetic-force-between-two-balls](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1552-magnetic-force-between-two-balls) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2596-check-knight-tour-configuration](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/2965-find-missing-and-repeated-values) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AkshathChaudhary/DSA-JOURNEY/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
